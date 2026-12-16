@@ -1,0 +1,16 @@
+export const DEFAULT_CATEGORIES = [
+  { name: 'Продукти', type: 'expense', icon: 'shopping-cart' },
+  { name: 'Транспорт', type: 'expense', icon: 'car' },
+  { name: 'Житло та комунальні послуги', type: 'expense', icon: 'home' },
+  { name: 'Здоров\u2019я', type: 'expense', icon: 'heart' },
+  { name: 'Розваги', type: 'expense', icon: 'gamepad' },
+  { name: 'Покупки', type: 'expense', icon: 'shopping-bag' },
+  { name: 'Освіта', type: 'expense', icon: 'graduation-cap' },
+  { name: 'Подорожі', type: 'expense', icon: 'plane' },
+  { name: 'Інше', type: 'expense', icon: 'sparkles' },
+  { name: 'Зарплата', type: 'income', icon: 'wallet' },
+  { name: 'Підробіток', type: 'income', icon: 'briefcase' },
+  { name: 'Стипендія', type: 'income', icon: 'book-open' },
+  { name: 'Подарунки', type: 'income', icon: 'gift' },
+  { name: 'Інші доходи', type: 'income', icon: 'coins' },
+];
